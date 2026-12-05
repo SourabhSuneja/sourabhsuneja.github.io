@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sourabh Suneja — Computer Teacher, Cambridge Curriculum</title>
+<style>
+  :root{
+    --ink:#1a2e3c; --muted:#5b6b76; --teal:#176068; --gold:#ad8a44;
+    --line:#dde4e6; --paper:#fff; --soft:#f3f6f6;
+  }
+  *{box-sizing:border-box}
+  html{background:#e9edef}
+  body{
+    margin:0; color:var(--ink); background:var(--paper);
+    font-family:"Aptos","Segoe UI",Arial,sans-serif;
+    font-size:9.6pt; line-height:1.38;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .cv{width:210mm; margin:18px auto; background:#fff; box-shadow:0 8px 30px #142b3a18}
+  .page{min-height:297mm; display:grid; grid-template-columns:62mm 1fr}
+  .topline{height:5px;background:linear-gradient(90deg,var(--teal) 0 72%,var(--gold) 72% 100%)}
+
+  .side{background:var(--soft); padding:13mm 9mm 10mm 12mm; border-right:1px solid var(--line)}
+  .main{padding:13mm 14mm 10mm 10mm}
+
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:20pt;line-height:1.08;letter-spacing:-.3px;margin:0 0 4px;color:var(--ink);font-weight:700}
+  .role{font-size:8.4pt;letter-spacing:.8px;color:var(--teal);font-weight:700;margin-bottom:14px}
+
+  .side h2{font-family:Georgia,serif;font-size:9.3pt;text-transform:uppercase;letter-spacing:.5px;color:var(--teal);margin:16px 0 6px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+  .side h2:first-of-type{margin-top:0}
+  .contact p{margin:0 0 5px;font-size:8.3pt;color:var(--muted);word-break:break-word}
+  a{color:var(--teal);text-decoration:none}
+
+  .skill-block{margin-bottom:9px}
+  .skill-block b{display:block;font-size:8.1pt;color:var(--ink);margin-bottom:1px}
+  .skill-block span{font-size:8.1pt;color:var(--muted)}
+
+  .award{font-size:8.1pt;margin-bottom:8px}
+  .award b{display:block;color:var(--ink);font-size:8.3pt}
+  .award span{color:var(--muted)}
+
+  .edu-item{margin-bottom:7px;font-size:8.1pt}
+  .edu-item b{display:block;font-size:8.4pt}
+  .edu-item span{color:var(--muted)}
+
+  .section-title{font-family:Georgia,"Times New Roman",serif;font-size:11pt;letter-spacing:.3px;text-transform:uppercase;color:var(--ink);margin:0 0 7px;padding-bottom:4px;border-bottom:1.3px solid var(--ink)}
+  .section{margin-top:13px}
+  .section:first-child{margin-top:0}
+
+  .intro{font-size:9.4pt;color:var(--ink);margin:0 0 2px;padding:9px 11px;background:var(--soft);border-left:3px solid var(--gold)}
+
+  .principles{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin:9px 0 0}
+  .principle{font-size:8.5pt;padding-left:11px;position:relative;color:var(--ink)}
+  .principle:before{content:"";position:absolute;left:0;top:.5em;width:4.5px;height:4.5px;background:var(--gold);border-radius:50%}
+
+  .job{margin:0 0 9px;break-inside:avoid}
+  .job-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+  .employer{font-family:Georgia,"Times New Roman",serif;font-size:10.2pt;font-weight:700}
+  .date{font-size:8pt;color:var(--muted);white-space:nowrap;font-style:italic}
+  .job-title{font-size:8.6pt;color:var(--teal);font-weight:700;margin:0 0 3px}
+  ul{margin:3px 0 0 14px;padding:0}
+  li{padding-left:1px;margin:1.5px 0;font-size:8.7pt}
+  li::marker{color:var(--gold)}
+  .impact{font-weight:700;color:var(--ink)}
+
+  .projects{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:2px}
+  .project{padding:6px 8px;border:1px solid var(--line);border-left:2.5px solid var(--teal);break-inside:avoid}
+  .project-name{font-weight:700;font-size:8.6pt;display:block}
+  .project p{margin:2px 0 0;color:var(--muted);font-size:7.9pt;line-height:1.3}
+
+  .footer{padding:6px 14mm 0 10mm;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#8a969d;font-size:7.3pt;grid-column:1 / -1}
+
+  @page{size:A4;margin:0}
+  @media print{
+    html,body{background:#fff}
+    .cv{width:210mm;margin:0;box-shadow:none}
+    .page{width:210mm;min-height:297mm}
+    a{color:inherit}
+  }
+  @media screen and (max-width:800px){
+    .cv{width:100%;margin:0;box-shadow:none}
+    .page{grid-template-columns:1fr;}
+    .side{border-right:none;border-bottom:1px solid var(--line)}
+  }
+</style>
+</head>
+<body>
+<div class="cv">
+  <div class="topline"></div>
+  <div class="page">
+
+    <aside class="side">
+      <h1>Sourabh Suneja</h1>
+      <div class="role">COMPUTER SCIENCE EDUCATOR<br>&amp; EDTECH INNOVATOR</div>
+
+      <h2>Contact</h2>
+      <div class="contact">
+        <p>Jaipur, Rajasthan, India</p>
+        <p>+91 86191 53370</p>
+        <p><a href="mailto:sourabhsuneja021@gmail.com">sourabhsuneja021@gmail.com</a></p>
+        <p><a href="https://sourabhsuneja.github.io/">Portfolio & Selected Work ↗</a></p>
+      </div>
+
+      <h2>Technical Toolkit</h2>
+      <div class="skill-block"><b>Education</b><span>Computational thinking · Project-based learning · Curriculum &amp; resource design · Gamified learning</span></div>
+      <div class="skill-block"><b>Programming</b><span>Python · JavaScript · HTML5/CSS3 · PHP · MySQL</span></div>
+      <div class="skill-block"><b>App &amp; Web Dev</b><span>Android · React / React Native · Supabase · UI/UX</span></div>
+      <div class="skill-block"><b>Emerging Tech</b><span>Generative AI tools · Chatbots · Robotics</span></div>
+
+      <h2>Awards &amp; Recognition</h2>
+      <div class="award"><b>Dronacharya Teacher's Excellence Award</b><span>Hon. by Rajasthan Education Minister</span></div>
+      <div class="award"><b>"Engine of Innovation" Award</b><span>Jamna Vidyapeeth, for school-wide tech innovation</span></div>
+
+      <h2>Education</h2>
+      <div class="edu-item"><b>Bachelor of Commerce</b><span>University of Rajasthan · 2019</span></div>
+      <div class="edu-item"><b>Senior Secondary &amp; Secondary</b><span>SVM Public School, CBSE · 2014–16</span></div>
+    </aside>
+
+    <main class="main">
+
+      <section class="section">
+        <p class="intro"><strong>6+ years</strong> designing and delivering practical, inquiry-led computing education — combining classroom teaching with hands-on development of websites, apps, games and AI-enabled learning tools. Brings a philosophy of learning through investigation, making and reflection, helping students move from using technology to understanding, creating and applying it.</p>
+        <div style="display: none" class="principles">
+          <div class="principle"><b>Learning by making:</b> practical labs &amp; authentic projects.</div>
+          <div class="principle"><b>Inquiry &amp; problem-solving:</b> test, iterate, improve.</div>
+          <div class="principle"><b>Progressive scaffolding</b> by age &amp; prior knowledge.</div>
+          <div class="principle"><b>Digital citizenship:</b> safe, ethical, responsible AI use.</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <article class="job">
+          <div class="job-head"><div class="employer">Gopal Sharma Memorial School, Jaipur</div><div class="date">Aug 2026 – Present</div></div>
+          <div class="job-title">Computer Teacher</div>
+          <ul>
+            <li>Delivers a <span class="impact">practical-first, lab-led computing programme</span> centred on hands-on exploration and application.</li>
+            <li>Develops gamified activities and digital tools making programming concepts engaging and accessible; introduces AI-assisted tools for student problem-solving.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head"><div class="employer">Jamna Vidyapeeth Senior Secondary School</div><div class="date">2022 – Jul 2026</div></div>
+          <div class="job-title">Technical Coordinator &amp; Lead IT Educator</div>
+          <ul>
+            <li><span class="impact">Led school-wide digital innovation</span> — QR-based result systems, live-scoring platforms and event digital workflows.</li>
+            <li><span class="impact">Mentored student developers:</span> Grade 6 students built a Python COVID-19 prediction app; seniors published personal websites. Introduced coding &amp; robotics, guiding sensor-based robotic vehicle builds.</li>
+            <li>Built two school-wide Android apps (<b>2,000+ downloads</b>), designed and authored the school magazine, <i>Ujali Kiran</i>.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head"><div class="employer">SVM Public School</div><div class="date">2020 – 2022</div></div>
+          <div class="job-title">Computer Educator &amp; Technology Integrator</div>
+          <ul>
+            <li>Taught foundational computing through a <span class="impact">100% practical, lab-based approach</span>; integrated IoT and Amazon Alexa into classroom learning.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Selected EdTech Projects</h2>
+        <div class="projects">
+          <div class="project"><span class="project-name">JVP Spark &amp; JVP Teachers</span><p>Student learning app (results, quizzes, AI chatbot, gamified self-assessment) and a teacher companion app for attendance, marks and lesson planning. 2,000+ downloads on Play Store.</p></div>
+          <div class="project"><span class="project-name">My GSMS — School EdTech Toolkit</span><p>Web suite for lesson planning, substitution workflows, approvals and classroom resources.</p></div>
+          <div class="project"><span class="project-name">AI Learning &amp; Assessment Tools</span><p>AI-enabled paper generators, quiz-conducting tools and a parent-support chatbot.</p></div>
+          <div class="project"><span class="project-name">Live Score Tracker</span><p>Built a QR-based event tool recording student participation, tracking winners and displaying live scores in real time for school events.</p></div>
+        </div>
+      </section>
+
+    </main>
+    <div class="footer"><span>SOURABH SUNEJA · COMPUTER SCIENCE EDUCATOR & EDTECH INNOVATOR</span><span>sourabhsuneja.github.io</span></div>
+  </div>
+</div>
+</body>
+</html>
