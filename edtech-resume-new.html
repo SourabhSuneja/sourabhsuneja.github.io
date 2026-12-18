@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sourabh Suneja - Resume</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --text-dark: #1a1a1a;
+    --text-body: #2b2b2b;
+    --accent: #1f4e5f;
+    --rule: #1a1a1a;
+    --muted: #444444;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e9e9e9;
+  }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: var(--text-body);
+    line-height: 1.42;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 12px auto;
+    background: #ffffff;
+    padding: 14mm 16mm;
+    box-shadow: 0 0 8px rgba(0,0,0,0.25);
+  }
+
+  /* HEADER */
+  .name {
+    font-size: 25pt;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: var(--text-dark);
+    margin: 0 0 2px 0;
+    font-family: 'Georgia', serif;
+  }
+
+  .title {
+    font-size: 11.3pt;
+    font-style: italic;
+    color: var(--accent);
+    margin: 0 0 7px 0;
+  }
+
+  .contact {
+    font-size: 9.3pt;
+    color: var(--muted);
+    margin: 0 0 10px 0;
+  }
+
+  .contact a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .header-rule {
+    border: none;
+    border-top: 1.6px solid var(--rule);
+    margin: 0 0 10px 0;
+  }
+
+  .summary {
+    font-size: 9.8pt;
+    text-align: justify;
+    margin: 0 0 14px 0;
+    color: var(--text-body);
+  }
+
+  /* SECTION HEADERS */
+  .section-title {
+    font-size: 11.5pt;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    color: var(--text-dark);
+    text-transform: uppercase;
+    margin: 0 0 6px 0;
+    padding-bottom: 2px;
+    border-bottom: 1.2px solid var(--rule);
+  }
+
+  section {
+    margin-bottom: 13px;
+  }
+
+  /* CORE SKILLS */
+  .skills-row {
+    font-size: 9.6pt;
+    margin-bottom: 4px;
+    line-height: 1.45;
+  }
+
+  .skills-label {
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+
+  /* EXPERIENCE */
+  .job {
+    margin-bottom: 10px;
+  }
+
+  .job:last-child {
+    margin-bottom: 0;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 10.3pt;
+  }
+
+  .job-title {
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+
+  .job-org {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .job-dates {
+    font-size: 9.3pt;
+    font-style: italic;
+    color: var(--muted);
+    white-space: nowrap;
+    padding-left: 10px;
+  }
+
+  ul.bullets {
+    margin: 4px 0 0 0;
+    padding-left: 16px;
+  }
+
+  ul.bullets li {
+    font-size: 9.6pt;
+    margin-bottom: 2.5px;
+    text-align: justify;
+  }
+
+  /* PROJECTS */
+  .project {
+    margin-bottom: 8px;
+  }
+
+  .project:last-child {
+    margin-bottom: 0;
+  }
+
+  .project-title {
+    font-size: 10.1pt;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+
+  .project-title .stat {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .project-desc {
+    font-size: 9.6pt;
+    margin: 2px 0 0 0;
+    text-align: justify;
+  }
+
+  .project-desc .tech {
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* EDUCATION */
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9.8pt;
+    margin-bottom: 3px;
+  }
+
+  .edu-degree {
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+
+  .edu-org {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .edu-year {
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* AWARDS */
+  ul.awards {
+    margin: 0;
+    padding-left: 16px;
+  }
+
+  ul.awards li {
+    font-size: 9.6pt;
+    margin-bottom: 2.5px;
+  }
+
+  .awards .giver {
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* PRINT */
+  @media print {
+    html, body {
+      background: #fff;
+    }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      width: auto;
+      min-height: auto;
+      padding: 10mm 14mm;
+    }
+    @page {
+      size: A4;
+      margin: 0;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #e9e9e9; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="name">Sourabh Suneja</div>
+  <div class="title">EdTech Product Developer &amp; Computer Science Educator</div>
+  <div class="contact">
+    Jaipur, Rajasthan, India | +91 8619153370 | sourabhsuneja021@gmail.com |
+    <a href="https://sourabhsuneja.github.io">sourabhsuneja.github.io</a> |
+    <a href="https://sunejatech.com">sunejatech.com</a>
+  </div>
+  <hr class="header-rule">
+
+  <p class="summary">
+    EdTech-focused Computer Science educator and self-taught full-stack developer with 5+ years of
+    classroom experience and a proven track record of shipping school technology products end-to-end —
+    from UX and development to AI integration and deployment. Products built have crossed 2 lakh+ portal
+    views/year, 7k+ combined app downloads and 2,000+ student participants tracked live. Combines a
+    teacher's understanding of real classroom and administrative workflows with hands-on product-development
+    skills, making the transition into EdTech product roles a natural fit.
+  </p>
+
+  <section>
+    <div class="section-title">Core Skills</div>
+    <div class="skills-row"><span class="skills-label">Product &amp; EdTech:</span> Learning Experience Design, Product Lifecycle (Discovery to Deployment), Gamification, Curriculum-aligned Content Design, User Research (Teachers/Students/Admins)</div>
+    <div class="skills-row"><span class="skills-label">Technical:</span> HTML5, CSS3, JavaScript, React Native, Expo, Supabase, REST APIs, SQL, PHP/MySQL, Authentication &amp; RLS, PWA, AWS/Cloud Storage, AI Integration, Android Deployment, GitHub</div>
+  </section>
+
+  <section>
+    <div class="section-title">Professional Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span><span class="job-title">Freelance Gamified Learning Developer</span> — <span class="job-org">Independent / Self-employed</span></span>
+        <span class="job-dates">Aug 2026 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Designing and building gamified learning tools for kids as an independent developer, with 50+ tools created to date to make learning more engaging and fun.</li>
+        <li>Built a KBC-style AI-powered quiz game, using AI to generate and adapt questions for an interactive, show-style learning experience.</li>
+        <li>Developed data-sorting games, math games and memory-booster activities, translating curriculum concepts into playable, visual experiences.</li>
+        <li>Applying 5+ years of classroom and EdTech product-development experience to design tools grounded in real student learning needs.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span><span class="job-title">Technical Coordinator &amp; IT Educator</span> — <span class="job-org">Jamna Vidyapeeth Sr. Sec. School</span></span>
+        <span class="job-dates">2022 – Jul 2026</span>
+      </div>
+      <ul class="bullets">
+        <li>Designed and deployed school-wide digital products covering results, marks, lesson planning, teacher workflows, student resources, quizzes and academic communication.</li>
+        <li>Built My JVP Portal, a full-stack platform for marks, syllabus, blueprints, QR result access and automated academic workflows; crossed 2 lakh+ views in a year (4k–5k/day during exams).</li>
+        <li>Developed JVP Spark, a gamified learning Android app with AI/chatbot and assignment-support features, crossing 2,000+ Play Store downloads; also built additional Android learning games with 5,000+ combined downloads.</li>
+        <li>Built a live sports-tracking system adopted for school sports meets, tracking 2,000+ student participants in real time and digitising a traditionally manual event workflow.</li>
+        <li>Introduced and mentored students in coding, robotics, web development and game development, including live deployment of student projects.</li>
+        <li>Built QR-based result dissemination, AI-assisted educational tools and automation to reduce repetitive school work.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span><span class="job-title">Computer Educator &amp; Technology Integrator</span> — <span class="job-org">SVM Public School</span></span>
+        <span class="job-dates">2021 – 2022</span>
+      </div>
+      <ul class="bullets">
+        <li>Delivered practical, lab-oriented Computer Science instruction with emphasis on programming and problem-solving.</li>
+        <li>Integrated IoT and voice technology into classroom activities, exploring technology as a learning medium.</li>
+        <li>Guided students in building websites, programming projects and digital portfolios.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Selected EdTech Products &amp; Projects</div>
+
+    <div class="project">
+      <div class="project-title">My JVP School Portal — Full-stack school operations &amp; academic platform <span class="stat">· 2 lakh+ views/year</span></div>
+      <div class="project-desc">Digitised marks entry, syllabus/blueprints, PT statements, QR result access, lesson resources, quizzes and teacher/student workflows. Built for real school requirements at scale. <span class="tech">(HTML, CSS, JS, Supabase, Auth/RLS, APIs, PWA)</span></div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">JVP Spark — Gamified learning Android app <span class="stat">· 2,000+ Play Store downloads</span></div>
+      <div class="project-desc">School-focused app combining gamified learning, AI chatbots and automated assignment support to increase engagement with learning technology. <span class="tech">(React Native, Expo, AI Integration)</span></div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Sports Tracker — Real-time event technology <span class="stat">· 2,000+ students tracked</span></div>
+      <div class="project-desc">Live scoring and participation-tracking system built for school sports meets, replacing a manual event workflow with real-time updates and notifications.</div>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Interactive Learning Game Library <span class="stat">· 5,000+ combined downloads</span></div>
+      <div class="project-desc">Android and browser-based learning games (Typing Adventure, Number Line Adventure, Clock Quest, Balance Scale, Pizza Fractions, Circuit Lab, Geometry Studio and more) making concepts playable and visual.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Education</div>
+    <div class="edu-row">
+      <span><span class="edu-degree">B.Com</span> — <span class="edu-org">University of Rajasthan</span></span>
+      <span class="edu-year">2019</span>
+    </div>
+    <div class="edu-row">
+      <span><span class="edu-degree">Senior Secondary (CBSE)</span> — <span class="edu-org">SVM Public School</span></span>
+      <span class="edu-year">2016</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Awards</div>
+    <ul class="awards">
+      <li>Dronacharya Teacher's Excellence Award — <span class="giver">Rajasthan Education Minister</span></li>
+      <li>"Engine of Innovation" Award — <span class="giver">Jamna Vidyapeeth, for technological innovation</span></li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
