@@ -40,13 +40,22 @@
     justify-content: center;
     margin-bottom: 22px;
   }
-  .photo-wrap img {
+  .photo-frame {
     width: 110px;
     height: 110px;
     border-radius: 50%;
-    object-fit: cover;
+    overflow: hidden;
     border: 4px solid #fff;
     box-shadow: 0 0 0 1px #ddd;
+    position: relative;
+  }
+  .photo-frame img {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 160%;
+    object-fit: cover;
+    top: -5.5px; /* centered (-33px) shifted down by 25% of frame height (27.5px) */
   }
   .contact-item {
     display: flex;
@@ -264,6 +273,21 @@
   }
   .note-list li .bullet { color: #9c2b3a; }
   .note-list li b { color: #1b1b1b; }
+
+  /* Page 2 - one column */
+  .page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+  .full-page {
+    width: 100%;
+    padding: 34px 40px;
+  }
+  .proj-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
 </style>
 </head>
 <body>
@@ -272,7 +296,9 @@
   <!-- SIDEBAR -->
   <div class="sidebar">
     <div class="photo-wrap">
-      <img src="https://sunejatech.com/images/sourabh_suneja_new.png" alt="Sourabh Suneja">
+      <div class="photo-frame">
+        <img src="https://sunejatech.com/images/sourabh_suneja_new.png" alt="Sourabh Suneja">
+      </div>
     </div>
 
     <div class="contact-item"><span class="icon">&#9742;</span><span>+91 8619153370</span></div>
@@ -398,31 +424,38 @@
       </div>
     </div>
 
+  </div>
+</div>
+
+<div class="page page-break">
+  <div class="full-page">
     <div class="section">
       <div class="section-title proj"><span class="ic">&#128279;</span> KEY EDTECH PROJECTS &amp; APPS</div>
 
-      <div class="proj-card">
-        <div class="p-title"><span class="ic">&#128241;</span> JVP Teachers App</div>
-        <div class="p-desc">AI-powered mobile app simplifying attendance and marks records for teachers.</div>
-        <a href="https://play.google.com/store/apps/details?id=com.jvp.teachers" target="_blank">Play Store &#8599;</a>
-      </div>
+      <div class="proj-grid">
+        <div class="proj-card">
+          <div class="p-title"><span class="ic">&#128241;</span> JVP Teachers App</div>
+          <div class="p-desc">AI-powered mobile app simplifying attendance and marks records for teachers.</div>
+          <a href="https://play.google.com/store/apps/details?id=com.jvp.teachers" target="_blank">Play Store &#8599;</a>
+        </div>
 
-      <div class="proj-card">
-        <div class="p-title"><span class="ic">&#9889;</span> JVP Spark App</div>
-        <div class="p-desc">Android ecosystem for schools with gamified learning and AI chatbots.</div>
-        <a href="https://myjvp.in/jvp-spark/" target="_blank">Play Store &#8599;</a>
-      </div>
+        <div class="proj-card">
+          <div class="p-title"><span class="ic">&#9889;</span> JVP Spark App</div>
+          <div class="p-desc">Android ecosystem for schools with gamified learning and AI chatbots.</div>
+          <a href="https://myjvp.in/jvp-spark/" target="_blank">Play Store &#8599;</a>
+        </div>
 
-      <div class="proj-card">
-        <div class="p-title"><span class="ic">&#127922;</span> Neon Carrom Game</div>
-        <div class="p-desc">Android Carrom game with custom physics and neon visual design.</div>
-        <a href="https://play.google.com/store/apps/details?id=io.github.neon_carrom_game.twa" target="_blank">Play Store &#8599;</a>
-      </div>
+        <div class="proj-card">
+          <div class="p-title"><span class="ic">&#127922;</span> Neon Carrom Game</div>
+          <div class="p-desc">Android Carrom game with custom physics and neon visual design.</div>
+          <a href="https://play.google.com/store/apps/details?id=io.github.neon_carrom_game.twa" target="_blank">Play Store &#8599;</a>
+        </div>
 
-      <div class="proj-card">
-        <div class="p-title"><span class="ic">&#127760;</span> My JVP Web Portal</div>
-        <div class="p-desc">Full-stack portal for mark entry, result calculation, and lesson plans.</div>
-        <a href="https://myjvp.in" target="_blank">Visit Portal &#8599;</a>
+        <div class="proj-card">
+          <div class="p-title"><span class="ic">&#127760;</span> My JVP Web Portal</div>
+          <div class="p-desc">Full-stack portal for mark entry, result calculation, and lesson plans.</div>
+          <a href="https://myjvp.in" target="_blank">Visit Portal &#8599;</a>
+        </div>
       </div>
     </div>
 
@@ -433,7 +466,6 @@
         <li><span class="bullet">&#8226;</span><span><b>AI Integration Suite:</b> Built AI-based paper generators, quiz conductors, and a Parent Support ChatBot for school use.</span></li>
       </ul>
     </div>
-
   </div>
 </div>
 </body>
