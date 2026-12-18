@@ -223,6 +223,27 @@
     font-style: italic;
   }
 
+  /* Keep related content together across page breaks */
+  .job,
+  .project,
+  .edu-row,
+  section > ul.awards li,
+  .skills-row {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .section-title {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  ul.bullets,
+  ul.awards {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
   /* PRINT */
   @media print {
     html, body {
@@ -233,11 +254,11 @@
       box-shadow: none;
       width: auto;
       min-height: auto;
-      padding: 10mm 14mm;
+      padding: 0;
     }
     @page {
       size: A4;
-      margin: 0;
+      margin: 14mm 16mm;
     }
   }
 
